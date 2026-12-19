@@ -10,6 +10,8 @@ date-based version because it is deployed directly as a static site.
 - Shareable `lang`, `width`, and `height` URL settings that stay synchronized
   with language and grid changes.
 - A localized Buy Me a Coffee support link in the application footer.
+- Google Analytics through the shared `doctorlai.github.io/ga.js` tag and a
+  Google AdSense tag that builds can disable or point at another publisher ID.
 
 ### Changed
 
@@ -17,6 +19,8 @@ date-based version because it is deployed directly as a static site.
   redundant recompression.
 - Improved screen-reader feedback with concise settings and piece-count status
   announcements.
+- Raised the development Node.js requirement to 22.22.2+ or 24.15+ to match
+  the jsdom test environment.
 
 ### Fixed
 
