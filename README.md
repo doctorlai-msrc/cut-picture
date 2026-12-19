@@ -105,6 +105,21 @@ The development server prints its local URL. Production output is written to
 | `npm run badge`            | Generate the JavaScript percentage badge data          |
 | `npm run check`            | Check formatting, lint, coverage, and production build |
 
+## Analytics and Ads
+
+The page loads the shared Google Analytics tag from
+`https://doctorlai.github.io/ga.js`, which starts Google Tag Manager only on
+HTTPS pages, so local development is not tracked. Production builds also
+include the Google AdSense tag. Its defaults are at the top of
+[`vite.config.js`](vite.config.js) and can be overridden per build:
+
+```bash
+ADSENSE_ENABLED=false npm run build
+ADSENSE_CLIENT=ca-pub-1234567890123456 npm run build
+```
+
+See [PRIVACY.md](PRIVACY.md) for the data these services may receive.
+
 ## Automation
 
 CI runs `npm run check` for pushes and pull requests targeting `main`. Pull
