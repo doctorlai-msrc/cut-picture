@@ -19,6 +19,8 @@ date-based version because it is deployed directly as a static site.
   redundant recompression.
 - Improved screen-reader feedback with concise settings and piece-count status
   announcements.
+- Raised the development Node.js requirement to 22.22.2+ or 24.15+ to match
+  the jsdom test environment.
 
 ### Fixed
 
