@@ -27,31 +27,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Check and build
-        run: npm run check
-
-      - name: Verify static site
-        run: |
-          test -f dist/index.html
-          test -n "$(find dist/assets -type f -name '*.js' -print -quit)"
-          test "$(find dist/lang -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 25
-
       - name: Configure Pages
         uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          path: dist
+          path: redirect
 
       - name: Deploy to GitHub Pages
         id: deployment
